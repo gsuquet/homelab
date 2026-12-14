@@ -29,7 +29,9 @@
       ]
     }
   ],
-  "dependencyDashboard": true,
+  "dependencyDashboard": {
+    "enabled": true
+  },
   "description": "Renovate config for the homelab repo. Every dependency is pinned (exact versions, digests, commit SHAs); low-risk tool updates merge themselves after all checks pass.",
   "extends": [
     "config:best-practices",
